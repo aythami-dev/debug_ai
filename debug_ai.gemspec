@@ -10,14 +10,14 @@ Gem::Specification.new do |spec|
 
   spec.summary = 'AI-powered debugging assistant for Ruby applications'
   spec.description = 'AI-powered log and code analysis tool for Ruby/Rails applications with multilingual support'
-  spec.homepage = 'https://github.com/YOUR_GITHUB_USERNAME/debug_ai'
+  spec.homepage = 'https://github.com/aythami-dev/debug_ai'
   spec.license = 'MIT'
   spec.required_ruby_version = '>= 2.5.0'
 
   spec.metadata['allowed_push_host'] = 'https://rubygems.org'
   spec.metadata['homepage_uri'] = spec.homepage
-  spec.metadata['source_code_uri'] = 'https://github.com/YOUR_GITHUB_USERNAME/debug_ai'
-  spec.metadata['changelog_uri'] = 'https://github.com/YOUR_GITHUB_USERNAME/debug_ai/blob/main/CHANGELOG.md'
+  spec.metadata['source_code_uri'] = 'https://github.com/aythami-dev/debug_ai'
+  spec.metadata['changelog_uri'] = 'https://github.com/aythami-dev/debug_ai/blob/main/CHANGELOG.md'
 
   # Specify which files should be added to the gem when it is released.
   spec.files = Dir[
