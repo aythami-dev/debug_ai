@@ -1,0 +1,47 @@
+===============================================================================
+
+DebugAI has been successfully installed! 🎉
+
+Next steps:
+
+1. 📁 Configuration files created:
+   - config/initializers/debug_ai.rb (Rails initializer)
+   - .env.debug_ai.example (Environment configuration template)
+
+2. 🔧 Setup your environment:
+   Copy the example file:
+   $ cp .env.debug_ai.example .env
+
+   Then edit .env with your AI provider settings:
+   - For LM Studio: Keep the default localhost settings
+   - For OpenAI: Add your API key and uncomment OpenAI settings
+   - For Anthropic: Add your API key and uncomment Claude settings
+
+3. 🚂 For Rails applications:
+   Edit config/initializers/debug_ai.rb to customize settings
+   Uncomment the auto_capture setting to enable automatic error capture
+
+4. 📖 Basic usage:
+   
+   # Wrap code that might error
+   DebugAI.auto do
+     # Your code here
+     User.find(params[:id])
+   end
+   
+   # Manual error handling
+   begin
+     risky_operation
+   rescue => error
+     DebugAI.handle_error(error)
+   end
+
+5. 🧪 Test your configuration:
+   
+   DebugAI.auto do
+     raise "Test error for DebugAI"
+   end
+
+For more information, visit: https://github.com/your-org/debug_ai
+
+===============================================================================

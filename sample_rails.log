@@ -1,0 +1,25 @@
+I, [2023-10-04T14:30:00.123456 #12345]  INFO -- : Started GET "/users/123" for 127.0.0.1 at 2023-10-04 14:30:00 +0000
+I, [2023-10-04T14:30:00.125456 #12345]  INFO -- : Processing by UsersController#show as HTML
+I, [2023-10-04T14:30:00.126456 #12345]  INFO -- :   Parameters: {"id"=>"123"}
+E, [2023-10-04T14:30:00.130456 #12345] ERROR -- : ActiveRecord::RecordNotFound: Couldn't find User with 'id'=123
+  app/controllers/users_controller.rb:15:in `show'
+  app/controllers/application_controller.rb:10:in `rescue_action'
+  /usr/local/bundle/gems/actionpack-7.0.0/lib/action_controller/base.rb:234:in `process_action'
+I, [2023-10-04T14:30:00.135456 #12345]  INFO -- : Completed 404 Not Found in 10ms
+
+I, [2023-10-04T14:31:15.234567 #12345]  INFO -- : Started POST "/users/456/payments" for 127.0.0.1 at 2023-10-04 14:31:15 +0000
+I, [2023-10-04T14:31:15.236567 #12345]  INFO -- : Processing by PaymentsController#create as JSON
+I, [2023-10-04T14:31:15.237567 #12345]  INFO -- :   Parameters: {"user_id"=>"456", "amount"=>"100.00", "payment"=>{"card_number"=>"[FILTERED]"}}
+E, [2023-10-04T14:31:15.245567 #12345] ERROR -- : NoMethodError: undefined method `charge' for nil:NilClass
+  app/models/payment.rb:25:in `process_payment'
+  app/controllers/payments_controller.rb:12:in `create'
+  /usr/local/bundle/gems/actionpack-7.0.0/lib/action_controller/base.rb:234:in `process_action'
+I, [2023-10-04T14:31:15.250567 #12345]  INFO -- : Completed 500 Internal Server Error in 14ms
+
+I, [2023-10-04T14:32:30.345678 #12345]  INFO -- : Started GET "/api/v1/stats" for 127.0.0.1 at 2023-10-04 14:32:30 +0000
+I, [2023-10-04T14:32:30.347678 #12345]  INFO -- : Processing by Api::V1::StatsController#index as JSON
+E, [2023-10-04T14:32:30.355678 #12345] ERROR -- : ZeroDivisionError: divided by 0
+  app/models/stats.rb:45:in `calculate_average'
+  app/controllers/api/v1/stats_controller.rb:8:in `index'
+  /usr/local/bundle/gems/actionpack-7.0.0/lib/action_controller/base.rb:234:in `process_action'
+I, [2023-10-04T14:32:30.360678 #12345]  INFO -- : Completed 500 Internal Server Error in 13ms

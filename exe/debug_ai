@@ -1,0 +1,9 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+# Add the lib directory to the load path
+$LOAD_PATH.unshift(File.expand_path('../lib', __dir__))
+
+require 'debug_ai/cli'
+
+DebugAI::CLI.start(ARGV)

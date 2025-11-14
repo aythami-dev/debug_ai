@@ -1,0 +1,53 @@
+/.bundle/
+/.yardoc
+/_yardoc/
+/coverage/
+/doc/
+/pkg/
+/spec/reports/
+/tmp/
+
+# rspec failure tracking
+.rspec_status
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.debug_ai
+*.env
+
+# Gem builds
+*.gem
+*.rbc
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Log files
+# Mantener sample_rails.log para demostración
+*.log
+!sample_rails.log
+
+# Dependency directories
+node_modules/
+
+# Ruby version files
+.ruby-version
+.rbenv-version
+
+# Bundler
+vendor/bundle
